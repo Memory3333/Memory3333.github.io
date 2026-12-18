@@ -126,15 +126,6 @@ Designed for **2G feature phones** — zero data, zero smartphone, zero bank acc
 
 ---
 
-## Team
-
-| Name | Role | Institution |
-|------|------|-------------|
-| **Lydia Wanjiku** | Team Lead, Backend & Emissions Engine | University of Nairobi, Kenya |
-| **Amina Barakat** | Mobile & USSD Developer | University of Khartoum, Sudan |
-| **Rutendo Chikwanda** | Database Architecture & Audit Systems | University of Zambia |
-
----
 
 ## Impact
 
@@ -188,21 +179,5 @@ Full flow: Trader USSD enrol → fuel log → emissions calc → bundle formatio
 
 ---
 
-## Documentation
-
-- [Emissions Methodology (TPDDTEC)](docs/tpddtec-implementation.md)
-- [Audit Trail Specification](docs/audit-trail-spec.md)
-- [USSD Flow Diagrams](docs/ussd-flows.md)
-- [Buyer Dashboard Guide](docs/buyer-guide.md)
-
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE)
-
----
-
-*Submitted to the Falling Walls Global Call for Science Breakthroughs 2026 — Engineering & Technology*
 
 *Team SokoCarbon | Breaking the Wall of Carbon Finance Exclusion*
