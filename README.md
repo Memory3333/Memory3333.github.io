@@ -3,7 +3,6 @@
 
 **Micro-Carbon Credit Aggregation Platform for Informal Clean Cooking Traders**
 
-> *Breaking the Wall of Carbon Finance Exclusion*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform: Sub-Saharan Africa](https://img.shields.io/badge/Platform-Sub--Saharan%20Africa-orange.svg)]()
